@@ -1,0 +1,28 @@
+# mixiu 博客 · LLM 友好站点说明
+
+本站是梦苍的个人博客，基于 OpenRin（Rin v1）构建，部署在 Cloudflare Workers。
+
+## 站点信息
+
+- **站点名称**：mixiu
+- **站点地址**：https://blog.mixiu.chat
+- **描述**：个人博客，记录技术折腾与服务搭建（Cloudflare 免费额度生态）
+- **默认语言**：简体中文
+
+## 内容入口
+
+- **文章列表**：https://blog.mixiu.chat/
+- **订阅源（RSS）**：https://blog.mixiu.chat/rss.xml
+- **站点地图**：https://blog.mixiu.chat/sitemap.xml
+- **文章永久链接格式**：/post/:slug
+
+## 文章
+
+1. 《mixiu.chat：五个服务，一个 Cloudflare 免费额度》（2026-12-28）
+   https://blog.mixiu.chat/post/mixiu-chat-五个服务-一个-cloudflare-免费额度
+   主题：在 Cloudflare 免费额度上搭建个人服务生态的记录
+
+## 技术栈
+
+- OpenRin v1（Cloudflare Workers + D1 + Queues）
+- 管理后台：/admin（PAT 认证）
